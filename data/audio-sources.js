@@ -1,8 +1,8 @@
 window.SW = window.SW || {};
 window.SW.BUNDLED_MANIFEST = {
   "schema": "stillwave-audio-manifest/v1",
-  "version": 3,
-  "updatedAt": "2026-11-23T11:47:10Z",
+  "version": 4,
+  "updatedAt": "2026-11-30T12:55:33Z",
   "verifiedAt": "2026-11-09",
   "count": 30,
   "scenes": {
